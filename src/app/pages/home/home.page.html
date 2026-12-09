@@ -54,7 +54,7 @@
             <ion-card-content>
               <p class="meta">
                 <fn-rating-tag-component [rate]="r.rating"></fn-rating-tag-component>
-                <span><ion-icon name="time-outline" aria-hidden="true" /> {{ r.deliveryTime }} min</span>
+                <fn-deliveryTime-tag-component [time]="r.deliveryTime"></fn-deliveryTime-tag-component>
                 <span>
                   <ion-icon name="bicycle-outline" aria-hidden="true" />
                   @if (r.deliveryFee === 0) { Enviament gratuït } @else { {{ r.deliveryFee | currency: 'EUR' }} }

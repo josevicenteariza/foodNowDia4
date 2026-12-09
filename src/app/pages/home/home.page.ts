@@ -12,6 +12,7 @@ import { locationOutline, starOutline, timeOutline, bicycleOutline } from 'ionic
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { RatingTagComponent } from '../../components/atoms/rating-tag/rating-tag-component/rating-tag-component';
+import { deliveryTimeTagComponent } from '../../components/atoms/deliveryTime-tag/deliveryTime-tag-component';
 
 // SOLUCIÓ DEL DIA 4 · Home adaptada del codi generat per Figma
 // - Dia 2 (kata): servei injectat, @for, cerca amb [(ngModel)], estat buit i «Només oberts»
@@ -23,7 +24,7 @@ import { RatingTagComponent } from '../../components/atoms/rating-tag/rating-tag
     FormsModule, CurrencyPipe, DecimalPipe, RouterLink,
     IonHeader, IonToolbar, IonTitle, IonContent, IonSearchbar,
     IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent,
-    IonBadge, IonChip, IonLabel, IonIcon, IonToggle, IonGrid, IonRow, IonCol, RatingTagComponent
+    IonBadge, IonChip, IonLabel, IonIcon, IonToggle, IonGrid, IonRow, IonCol, RatingTagComponent, deliveryTimeTagComponent
   ],
   templateUrl: './home.page.html',
   styleUrl: './home.page.scss',
