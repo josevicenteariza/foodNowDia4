@@ -11,6 +11,7 @@ import { PriceTagComponent } from '../../components/atoms/price-tag/price-tag.co
 import { MenuService } from '../../services/menu.service';
 import { Dish, DishCategory, DISH_CATEGORY_LABELS } from '../../models/dish.model';
 import { RatingTagComponent } from '../../components/atoms/rating-tag/rating-tag-component/rating-tag-component';
+import { QuantitystepperPabloComponent } from '../../components/molecules/quantitystepper-pablo/quantitystepper-pablo.component';
 
 
 // SOLUCIÓ DEL DIA 4 · Carta del restaurant
@@ -22,8 +23,9 @@ const RESTAURANT_ID = 1;
   imports: [
     DecimalPipe, RouterLink, PriceTagComponent,
     IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonContent,
-    IonList, IonListHeader, IonItem, IonLabel, IonNote, IonBadge, IonButton, IonIcon, RatingTagComponent
-  ],
+    IonList, IonListHeader, IonItem, IonLabel, IonNote, IonBadge, IonButton, IonIcon, RatingTagComponent,
+    QuantitystepperPabloComponent
+],
   templateUrl: './restaurant.page.html',
   styleUrl: './restaurant.page.scss',
 })
