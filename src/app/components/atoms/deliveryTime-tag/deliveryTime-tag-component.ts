@@ -7,7 +7,7 @@ import { IonIcon } from '@ionic/angular';
   imports: [DecimalPipe, IonIcon],
   selector: 'fn-deliveryTime-tag-component',
   styles: ``,
-  template: `<span class="deliveryTime"> <ion-icon name="time-outline" aria-hidden="true" /> {{ time() | number: '1.1-1' }}</span>`,
+  template: `<span class="deliveryTime"> <ion-icon name="time-outline" aria-hidden="true" /> {{ time()}} min</span>`,
 })
 export class deliveryTimeTagComponent {
   time = input.required<number>();
