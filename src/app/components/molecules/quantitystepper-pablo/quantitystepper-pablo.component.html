@@ -2,7 +2,7 @@
 <ion-item>
     <ion-button 
         size="small"
-        [disabled]="!canAdd"
+        [disabled]="canAdd()"
         (click)="addQuantity()" 
     >
         <ion-icon name="add-outline"></ion-icon>
@@ -11,7 +11,7 @@
     <p>{{quantity()}}</p>
     <ion-button 
         size="small"
-        [disabled]="!canDecrease"
+        [disabled]="canDecrease()"
         (click)="decreaseQuantity()"
     >
         <ion-icon name="remove-outline"></ion-icon>
